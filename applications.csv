@@ -1,0 +1,2 @@
+application_id,customer_id,name,phone,loan_amount,tenure,interest_rate,emi,status,timestamp
+APP001,CUST002,Priya Sharma,2345678901,450000.0,12,10.5,39666.87,Pending Document,2025-12-13 15:58:16
